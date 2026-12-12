@@ -44,6 +44,8 @@ Scope searches to source paths and extensions (e.g. `foundation/`, `tests/`, `do
 - **Package Manager:** `uv`
 - **Pathing:** Exclusively use `pathlib.Path` (never `os.path` or string path operations).
 - **Tooling:** Format and lint with `uv run pre-commit run --all-files`; the hooks in `.pre-commit-config.yaml` (ruff check and format, pyupgrade, file checks) are the single source of truth. Add new checks there as hooks.
+- **Tests:** `uv run --all-extras python -m unittest discover -s tests` (`unittest`, not pytest). CI runs the same on every push and pull request; the `Test` check is required on `main`.
+- **Releases:** bump `[project].version` in `pyproject.toml`, then push a matching `v*` tag (e.g. `v0.2.0`). The release workflow fails if the tag and the version differ; it runs the tests, builds, and creates the GitHub release. Nothing is published to PyPI.
 
 ---
 

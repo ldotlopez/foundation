@@ -1,5 +1,11 @@
 # foundation
 
+[![CI](https://github.com/ldotlopez/foundation/actions/workflows/ci.yml/badge.svg)](https://github.com/ldotlopez/foundation/actions/workflows/ci.yml)
+[![Release](https://github.com/ldotlopez/foundation/actions/workflows/release.yml/badge.svg)](https://github.com/ldotlopez/foundation/actions/workflows/release.yml)
+[![GitHub release](https://img.shields.io/github/v/release/ldotlopez/foundation?include_prereleases)](https://github.com/ldotlopez/foundation/releases)
+[![License](https://img.shields.io/github/license/ldotlopez/foundation)](LICENSE)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-zepolson-FFDD00?logo=buymeacoffee&logoColor=black)](https://www.buymeacoffee.com/zepolson)
+
 `foundation` is a Python library of reusable building blocks for applications and
 services. It currently provides cache and storage backends, plugin loading,
 logging and CLI helpers, plus small utilities for JSON, dates, text, and HTML
