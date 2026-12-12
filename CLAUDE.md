@@ -83,6 +83,8 @@ Scope searches to source paths and extensions (e.g. `foundation/`, `tests/`, `do
 
 Standard library first. Ask the user before adding any third-party package (see Explicit Dependencies above for how to add it once approved).
 
+Declare every dependency (runtime, extras and dev group) with a lower bound and an upper bound below the next major, e.g. `click>=8.5,<9`. Renovate auto-merges patch and minor updates; the upper bound keeps new majors out of the auto-merged lock-file maintenance, so they arrive as separate PRs for manual review.
+
 ---
 
 ## Code Style & Architecture Conventions

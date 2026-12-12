@@ -21,9 +21,9 @@ classifiers = [
     "Topic :: Software Development :: Libraries :: Python Modules",
 ]
 dependencies = [
-    "click",
-    "platformdirs",
-    "rich",
+    "click>=8.5,<9",
+    "platformdirs>=4.13,<5",
+    "rich>=15,<16",
 ]
 
 [project.urls]
@@ -33,11 +33,11 @@ Issues = "https://github.com/ldotlopez/foundation/issues"
 
 [project.optional-dependencies]
 scraping = [
-    "bs4>=0.0.2",
-    "html5lib",
-    "markdownify>=1.2.3",
-    "readability-lxml>=0.8.4.1",
-    "trafilatura>=2.1.0",
+    "bs4>=0.0.2,<1",
+    "html5lib>=1.1,<2",
+    "markdownify>=1.2.3,<2",
+    "readability-lxml>=0.8.4.1,<1",
+    "trafilatura>=2.1.0,<3",
 ]
 
 # # Not needed
@@ -47,7 +47,7 @@ scraping = [
 
 [dependency-groups]
 dev = [
-    "ipdb>=0.13.13",
-    "ipython>=9.16.1",
-    "pre-commit>=4.6.0",
+    "ipdb>=0.13.13,<1",
+    "ipython>=9.16.1,<10",
+    "pre-commit>=4.6.0,<5",
 ]

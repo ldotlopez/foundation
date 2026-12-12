@@ -307,22 +307,22 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "bs4", marker = "extra == 'scraping'", specifier = ">=0.0.2" },
-    { name = "click" },
-    { name = "html5lib", marker = "extra == 'scraping'" },
-    { name = "markdownify", marker = "extra == 'scraping'", specifier = ">=1.2.3" },
-    { name = "platformdirs" },
-    { name = "readability-lxml", marker = "extra == 'scraping'", specifier = ">=0.8.4.1" },
-    { name = "rich" },
-    { name = "trafilatura", marker = "extra == 'scraping'", specifier = ">=2.1.0" },
+    { name = "bs4", marker = "extra == 'scraping'", specifier = ">=0.0.2,<1" },
+    { name = "click", specifier = ">=8.5,<9" },
+    { name = "html5lib", marker = "extra == 'scraping'", specifier = ">=1.1,<2" },
+    { name = "markdownify", marker = "extra == 'scraping'", specifier = ">=1.2.3,<2" },
+    { name = "platformdirs", specifier = ">=4.13,<5" },
+    { name = "readability-lxml", marker = "extra == 'scraping'", specifier = ">=0.8.4.1,<1" },
+    { name = "rich", specifier = ">=15,<16" },
+    { name = "trafilatura", marker = "extra == 'scraping'", specifier = ">=2.1.0,<3" },
 ]
 provides-extras = ["scraping"]
 
 [package.metadata.requires-dev]
 dev = [
-    { name = "ipdb", specifier = ">=0.13.13" },
-    { name = "ipython", specifier = ">=9.16.1" },
-    { name = "pre-commit", specifier = ">=4.6.0" },
+    { name = "ipdb", specifier = ">=0.13.13,<1" },
+    { name = "ipython", specifier = ">=9.16.1,<10" },
+    { name = "pre-commit", specifier = ">=4.6.0,<5" },
 ]
 
 [[package]]
